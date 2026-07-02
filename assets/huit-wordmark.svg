@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 170" role="img" aria-labelledby="title">
+  <title id="title">Huit Tattoo Gallery</title>
+  <rect width="520" height="170" fill="#080808"/>
+  <g fill="#f7f1e8">
+    <text x="260" y="88" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="82" font-weight="700" letter-spacing="12">HUIT</text>
+    <rect x="112" y="108" width="296" height="3"/>
+    <text x="260" y="136" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="22" font-weight="700" letter-spacing="8">TATTOO GALLERY</text>
+  </g>
+</svg>

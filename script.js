@@ -34,7 +34,7 @@ const bodyPartAssets = {
 const bookingState = {
   designSource: "",
   selectedBodyPart: "arm",
-  selectedArtist: "Yagiz Yeni",
+  selectedArtist: "AYKUT",
   placement: {
     x: 0,
     y: 0,
@@ -50,18 +50,18 @@ const translations = {
     navApproach: "Approach",
     navBooking: "Booking",
     navContact: "Contact",
-    heroTitle: "Yagiz Yeni Tattoo",
-    heroLead: "Black and grey tattoo work by Yagiz Yeni, based in Istanbul - Bakirkoy.",
+    heroTitle: "Huit Tattoo Gallery",
+    heroLead: "Tattoo designs, custom pieces, and studio work from Huit Tattoo Gallery.",
     startBooking: "Start a booking",
     viewInstagram: "View Instagram",
-    workEyebrow: "Artist work",
+    workEyebrow: "Studio work",
     workTitle: "Selected tattoos",
     workText:
-      "A rotating preview of selected black and grey tattoo work by Yagiz Yeni.",
+      "A rotating preview of selected tattoo work from Huit Tattoo Gallery.",
     allWorks: "See all works",
     worksPageEyebrow: "Portfolio",
-    worksPageTitle: "Yagiz's works",
-    worksPageText: "A dedicated gallery page for Yagiz Yeni's black and grey tattoo work.",
+    worksPageTitle: "Huit works",
+    worksPageText: "Selected Huit Tattoo Gallery designs and tattoos. For the full live archive, open the studio Instagram.",
     cardOne: "Blackwork flow",
     cardTwo: "Fine contrast",
     cardThree: "Grey detail",
@@ -81,7 +81,7 @@ const translations = {
     bookingEyebrow: "Booking helper",
     bookingTitle: "Send a booking request.",
     bookingText:
-      "Add your name and idea for Yagiz Yeni. The selected body part and design preview stay connected to the request.",
+      "Add your name and idea for Huit Tattoo Gallery. The selected body part and design preview stay connected to the request.",
     nameLabel: "Customer name",
     placementLabel: "Placement",
     placementPlaceholder: "Forearm, ribs, ankle...",
@@ -96,9 +96,9 @@ const translations = {
     copied: "Copied",
     openInstagram: "Open Instagram DM",
     contactEyebrow: "Contact",
-    contactTitle: "DM Yagiz for the next piece.",
+    contactTitle: "DM Huit for the next piece.",
     dmInstagram: "DM on Instagram",
-    dmIntro: "Hi Yagiz, I would like to ask about a tattoo appointment.",
+    dmIntro: "Hi Huit Tattoo Gallery, I would like to ask about a tattoo appointment.",
     dmName: "Name",
     dmPlacement: "Placement",
     dmSize: "Approx. size",
@@ -110,18 +110,18 @@ const translations = {
     navApproach: "Surec",
     navBooking: "Randevu",
     navContact: "Iletisim",
-    heroTitle: "Yagiz Yeni Tattoo",
-    heroLead: "Istanbul - Bakirkoy merkezli Yagiz Yeni'den black and grey dovme isleri.",
+    heroTitle: "Huit Tattoo Gallery",
+    heroLead: "Huit Tattoo Gallery'den dovme tasarimlari, ozel parcalar ve studio isleri.",
     startBooking: "Randevu baslat",
     viewInstagram: "Instagram'i gor",
-    workEyebrow: "Sanatci isleri",
+    workEyebrow: "Studio isleri",
     workTitle: "Secili dovmeler",
     workText:
-      "Yagiz Yeni'nin secili black and grey dovme isleri icin donen bir onizleme.",
+      "Huit Tattoo Gallery'nin secili dovme isleri icin donen bir onizleme.",
     allWorks: "Tum isleri gor",
     worksPageEyebrow: "Portfolyo",
-    worksPageTitle: "Yagiz'in isleri",
-    worksPageText: "Yagiz Yeni'nin black and grey dovme isleri icin ayrilmis galeri sayfasi.",
+    worksPageTitle: "Huit isleri",
+    worksPageText: "Huit Tattoo Gallery'nin secili tasarim ve dovmeleri. Tum canli arsiv icin studio Instagram'ini ac.",
     cardOne: "Blackwork akis",
     cardTwo: "Ince kontrast",
     cardThree: "Gri detay",
@@ -141,7 +141,7 @@ const translations = {
     bookingEyebrow: "Randevu yardimcisi",
     bookingTitle: "Randevu talebi gonder.",
     bookingText:
-      "Yagiz Yeni icin ismini ve fikrini ekle. Secilen bolge ve tasarim onizlemesi talebe bagli kalir.",
+      "Huit Tattoo Gallery icin ismini ve fikrini ekle. Secilen bolge ve tasarim onizlemesi talebe bagli kalir.",
     nameLabel: "Musteri ismi",
     placementLabel: "Bolge",
     placementPlaceholder: "On kol, kaburga, bilek...",
@@ -156,9 +156,9 @@ const translations = {
     copied: "Kopyalandi",
     openInstagram: "Instagram DM ac",
     contactEyebrow: "Iletisim",
-    contactTitle: "Siradaki parca icin Yagiz'a DM at.",
+    contactTitle: "Siradaki parca icin Huit'e DM at.",
     dmInstagram: "Instagram'dan DM",
-    dmIntro: "Merhaba Yagiz, dovme randevusu hakkinda bilgi almak istiyorum.",
+    dmIntro: "Merhaba Huit Tattoo Gallery, dovme randevusu hakkinda bilgi almak istiyorum.",
     dmName: "Isim",
     dmPlacement: "Bolge",
     dmSize: "Yaklasik boyut",
@@ -456,7 +456,7 @@ function setupBookingFlow() {
 
   artistOptionButtons.forEach((button) => {
     button.addEventListener("click", () => {
-      bookingState.selectedArtist = button.dataset.artistOption || "Yagiz Yeni";
+      bookingState.selectedArtist = button.dataset.artistOption || "AYKUT";
       artistOptionButtons.forEach((item) => {
         item.classList.toggle("is-active", item.dataset.artistOption === bookingState.selectedArtist);
       });
@@ -579,7 +579,7 @@ if (workSlides.length > 1) {
 bookingForm?.addEventListener("submit", (event) => {
   event.preventDefault();
   const data = new FormData(bookingForm);
-  bookingState.selectedArtist = String(data.get("artist") || bookingArtistSelect?.value || "Yagiz Yeni");
+  bookingState.selectedArtist = String(data.get("artist") || bookingArtistSelect?.value || "AYKUT");
   bookingForm.dataset.lastBooking = JSON.stringify({
     name: data.get("name") || "",
     idea: data.get("idea") || "",

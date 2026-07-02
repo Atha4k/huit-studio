@@ -84,9 +84,29 @@ textarea {
 
 .brand {
   display: inline-grid;
+  align-items: center;
   min-width: 170px;
   color: var(--bone);
   line-height: 1;
+}
+
+.brand--logo {
+  min-width: clamp(122px, 14vw, 178px);
+}
+
+.studio-logo {
+  display: block;
+  object-fit: contain;
+}
+
+.studio-logo--header {
+  width: clamp(118px, 14vw, 176px);
+  height: auto;
+  border: 1px solid rgba(255, 250, 242, 0.2);
+  border-radius: 6px;
+  box-shadow:
+    0 0 18px rgba(255, 255, 255, 0.16),
+    0 10px 30px rgba(0, 0, 0, 0.28);
 }
 
 .desktop-nav {
@@ -242,8 +262,6 @@ textarea {
   width: 106%;
   object-fit: cover;
   filter: saturate(0.92) brightness(1.12);
-  animation: heroStudioDrift 26s ease-in-out infinite alternate;
-  will-change: transform;
 }
 
 .hero__shade {
@@ -274,7 +292,7 @@ textarea {
   justify-items: center;
   width: min(1180px, calc(100% - 36px));
   margin: 0 auto;
-  padding: 82px 0 30px;
+  padding: clamp(300px, 44vh, 390px) 0 30px;
   text-align: center;
 }
 
@@ -420,7 +438,7 @@ textarea {
   --machine-y: 0px;
   position: fixed;
   left: 50%;
-  top: clamp(150px, 22vh, 190px);
+  top: clamp(86px, 13vh, 126px);
   width: min(860px, 78vw);
   height: clamp(440px, 62vh, 640px);
   margin: 0;
@@ -484,6 +502,29 @@ textarea {
   transition: opacity 420ms ease, transform 420ms ease;
   z-index: 0;
   pointer-events: none;
+}
+
+.machine-logo-badge {
+  position: absolute;
+  left: 50%;
+  top: clamp(44px, 9vh, 76px);
+  z-index: 2;
+  width: clamp(76px, 10vw, 128px);
+  padding: 5px;
+  border: 1px solid rgba(255, 250, 242, 0.24);
+  border-radius: 5px;
+  background: rgba(5, 5, 5, 0.82);
+  box-shadow:
+    0 8px 24px rgba(0, 0, 0, 0.36),
+    0 0 18px rgba(255, 255, 255, 0.14);
+  opacity: 0.92;
+  pointer-events: none;
+  transform: translateX(-50%) rotate(-4deg);
+}
+
+.machine-logo-badge img {
+  width: 100%;
+  height: auto;
 }
 
 .machine-viewer.is-loaded .machine-viewer__fallback {
@@ -761,21 +802,21 @@ h3 {
 .work-bg--one {
   top: 16%;
   right: 8%;
-  background-image: url("assets/yigit/works/work-02.jpg");
+  background-image: url("assets/huit/works/work-01.jpg");
   transform: rotate(6deg);
 }
 
 .work-bg--two {
   bottom: 8%;
   right: 30%;
-  background-image: url("assets/yigit/works/work-06.jpg");
+  background-image: url("assets/huit/works/work-02.jpg");
   transform: rotate(-9deg) scale(0.86);
 }
 
 .work-bg--three {
   top: 6%;
   left: 6%;
-  background-image: url("assets/yigit/works/work-10.jpg");
+  background-image: url("assets/huit/works/work-03.jpg");
   transform: rotate(-4deg) scale(0.78);
 }
 
@@ -886,6 +927,10 @@ h3 {
   max-width: 620px;
   color: rgba(255, 250, 242, 0.72);
   line-height: 1.65;
+}
+
+.works-hero__instagram {
+  margin-top: 10px;
 }
 
 .works-grid {

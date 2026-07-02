@@ -5,22 +5,22 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta
       name="description"
-      content="Portfolio and booking page for Yagiz Yeni Tattoo."
+      content="Portfolio and booking page for Huit Tattoo Gallery."
     />
-    <title>Yagiz Yeni Tattoo | Tattoo Artist</title>
+    <title>Huit Tattoo Gallery | Tattoo Studio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link rel="preconnect" href="https://unpkg.com" />
     <link rel="preconnect" href="https://esm.sh" />
     <link rel="preload" href="assets/yigit/goat-studio-hero.png" as="image" />
-    <link rel="preload" href="assets/yigit/profile.jpg" as="image" />
+    <link rel="preload" href="assets/huit-wordmark.svg" as="image" />
     <link rel="preload" href="assets/yigit/machine-fallback.png" as="image" />
     <link rel="preload" href="public/models/tattoo-machine.glb" as="fetch" type="model/gltf-binary" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800;900&family=Fraunces:opsz,wght@9..144,600;9..144,800&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=20260630-0148" />
+    <link rel="stylesheet" href="styles.css?v=20260702-1638" />
     <script type="importmap">
       {
         "imports": {
@@ -32,8 +32,8 @@
   </head>
   <body>
     <header class="site-header">
-      <a class="brand" href="#top" aria-label="Yagiz Yeni Tattoo home">
-        <img class="artist-profile-image artist-profile-image--header" src="assets/yigit/profile.jpg" alt="Yagiz Yeni" />
+      <a class="brand brand--logo" href="#top" aria-label="Huit Tattoo Gallery home">
+        <img class="studio-logo studio-logo--header" src="assets/huit-wordmark.svg" alt="Huit Tattoo Gallery" />
       </a>
 
       <nav class="desktop-nav" aria-label="Main navigation">
@@ -50,7 +50,7 @@
         </button>
         <a
           class="icon-link"
-          href="https://www.instagram.com/yagizyenitattoo/"
+          href="https://www.instagram.com/huittattoogallery/"
           target="_blank"
           rel="noreferrer"
           aria-label="Open Instagram"
@@ -82,18 +82,21 @@
           data-model-src="public/models/tattoo-machine.glb"
           aria-label="Interactive 3D tattoo machine"
         >
+          <div class="machine-logo-badge" aria-hidden="true">
+            <img src="assets/huit-wordmark.svg" alt="" />
+          </div>
           <img class="machine-viewer__fallback" src="assets/yigit/machine-fallback.png" alt="" aria-hidden="true" />
         </div>
         <div class="hero__content">
-          <h1 data-i18n="heroTitle">Yagiz Yeni Tattoo</h1>
+          <h1 data-i18n="heroTitle">Huit Tattoo Gallery</h1>
           <p data-i18n="heroLead">
-            Black and grey tattoo work by Yagiz Yeni, based in Istanbul - Bakirkoy.
+            Tattoo designs, custom pieces, and studio work from Huit Tattoo Gallery.
           </p>
           <div class="hero__actions">
             <a class="button button--light" href="#booking" data-i18n="startBooking">Start a booking</a>
             <a
               class="button button--ghost"
-              href="https://www.instagram.com/yagizyenitattoo/"
+              href="https://www.instagram.com/huittattoogallery/"
               target="_blank"
               rel="noreferrer"
               data-i18n="viewInstagram"
@@ -115,21 +118,21 @@
             <p class="eyebrow" data-i18n="workEyebrow">Studio work</p>
             <h2 data-i18n="workTitle">Selected tattoos</h2>
             <p data-i18n="workText">
-              A rotating preview of selected black and grey tattoo work by Yagiz Yeni.
+              A rotating preview of selected tattoo work from Huit Tattoo Gallery.
             </p>
             <a class="button button--light" href="works.html" data-i18n="allWorks">See all works</a>
           </div>
           <div class="work-frame" aria-label="Rotating work preview">
             <div class="work-slide is-active work-slide--one">
-              <img src="assets/yigit/works/work-02.jpg" alt="Tattoo work by Yagiz Yeni" />
+              <img src="assets/huit/works/work-01.jpg" alt="Tattoo work by Huit Tattoo Gallery" />
               <span data-i18n="cardOne">Blackwork flow</span>
             </div>
             <div class="work-slide work-slide--two">
-              <img src="assets/yigit/works/work-06.jpg" alt="Black and grey tattoo work by Yagiz Yeni" />
+              <img src="assets/huit/works/work-02.jpg" alt="Tattoo work by Huit Tattoo Gallery" />
               <span data-i18n="cardTwo">Fine contrast</span>
             </div>
             <div class="work-slide work-slide--three">
-              <img src="assets/yigit/works/work-10.jpg" alt="Tattoo work by Yagiz Yeni" />
+              <img src="assets/huit/works/work-03.jpg" alt="Tattoo work by Huit Tattoo Gallery" />
               <span data-i18n="cardThree">Grey detail</span>
             </div>
           </div>
@@ -208,7 +211,10 @@
                 <h3 data-i18n="stepThreeTitle">Book the session</h3>
                 <p data-i18n="stepThreeText">Once the date and quote are clear, the appointment details are locked in.</p>
                 <div class="artist-mini-grid" aria-label="Artist selection">
-                  <button class="artist-mini-card is-active" type="button" data-artist-option="Yagiz Yeni">Yagiz Yeni</button>
+                  <button class="artist-mini-card is-active" type="button" data-artist-option="AYKUT">AYKUT</button>
+                  <button class="artist-mini-card" type="button" data-artist-option="SÜLEYMAN">SÜLEYMAN</button>
+                  <button class="artist-mini-card" type="button" data-artist-option="LONEF">LONEF</button>
+                  <button class="artist-mini-card" type="button" data-artist-option="JEFREE">JEFREE</button>
                 </div>
                 <a class="button button--light flow-booking-link" href="#booking">Continue to booking</a>
               </div>
@@ -226,7 +232,7 @@
           <p class="eyebrow" data-i18n="bookingEyebrow">Booking helper</p>
           <h2 data-i18n="bookingTitle">Send a booking request.</h2>
           <p data-i18n="bookingText">
-            Add your name and idea for Yagiz Yeni. The selected body part and design preview stay connected to the request.
+            Add your name and idea for Huit Tattoo Gallery. The selected body part and design preview stay connected to the request.
           </p>
         </div>
 
@@ -238,7 +244,10 @@
           <label>
             <span>Artist selection</span>
             <select name="artist" data-booking-artist>
-              <option>Yagiz Yeni</option>
+              <option>AYKUT</option>
+              <option>SÜLEYMAN</option>
+              <option>LONEF</option>
+              <option>JEFREE</option>
             </select>
           </label>
           <label class="wide">
@@ -253,11 +262,11 @@
       <section class="contact" id="contact">
         <div>
           <p class="eyebrow" data-i18n="contactEyebrow">Contact</p>
-          <h2 data-i18n="contactTitle">DM Yagiz for the next piece.</h2>
+          <h2 data-i18n="contactTitle">DM Huit for the next piece.</h2>
         </div>
         <a
           class="button button--light"
-          href="https://www.instagram.com/yagizyenitattoo/"
+          href="https://www.instagram.com/huittattoogallery/"
           target="_blank"
           rel="noreferrer"
         >
@@ -266,8 +275,8 @@
       </section>
     </main>
 
-    <script src="script.js?v=20260630-0148"></script>
-    <script type="module" src="model-viewer.js?v=20260630-0150"></script>
-    <script type="module" src="ambient-models.js?v=20260630-0148"></script>
+    <script src="script.js?v=20260702-1638"></script>
+    <script type="module" src="model-viewer.js?v=20260702-1638"></script>
+    <script type="module" src="ambient-models.js?v=20260702-1638"></script>
   </body>
 </html>
