@@ -34,7 +34,7 @@ const bodyPartAssets = {
 const bookingState = {
   designSource: "",
   selectedBodyPart: "arm",
-  selectedArtist: "Artist #1",
+  selectedArtist: "Yagiz Yeni",
   placement: {
     x: 0,
     y: 0,
@@ -50,22 +50,22 @@ const translations = {
     navApproach: "Approach",
     navBooking: "Booking",
     navContact: "Contact",
-    heroTitle: "GOAT Art Society",
-    heroLead: "A clean tattoo studio experience shaped around strong work, calm lighting, and direct booking.",
+    heroTitle: "Yagiz Yeni Tattoo",
+    heroLead: "Black and grey tattoo work by Yagiz Yeni, based in Istanbul - Bakirkoy.",
     startBooking: "Start a booking",
     viewInstagram: "View Instagram",
-    workEyebrow: "Studio work",
+    workEyebrow: "Artist work",
     workTitle: "Selected tattoos",
     workText:
-      "A rotating preview of selected tattoo work from the studio. Replace these frames as the final GOAT archive grows.",
+      "A rotating preview of selected black and grey tattoo work by Yagiz Yeni.",
     allWorks: "See all works",
     worksPageEyebrow: "Portfolio",
-    worksPageTitle: "Studio works",
-    worksPageText: "A dedicated gallery page for GOAT Art Society tattoo work. These are placeholders until the full studio archive is added.",
-    cardOne: "Cover-up flow",
-    cardTwo: "Red contrast",
-    cardThree: "Floral blackwork",
-    cardFour: "Custom placement",
+    worksPageTitle: "Yagiz's works",
+    worksPageText: "A dedicated gallery page for Yagiz Yeni's black and grey tattoo work.",
+    cardOne: "Blackwork flow",
+    cardTwo: "Fine contrast",
+    cardThree: "Grey detail",
+    cardFour: "Custom piece",
     noteReference: "reference",
     notePlacement: "placement",
     noteSize: "size",
@@ -81,7 +81,7 @@ const translations = {
     bookingEyebrow: "Booking helper",
     bookingTitle: "Send a booking request.",
     bookingText:
-      "Add your name, idea, and preferred artist. The selected body part and design preview stay connected to the request.",
+      "Add your name and idea for Yagiz Yeni. The selected body part and design preview stay connected to the request.",
     nameLabel: "Customer name",
     placementLabel: "Placement",
     placementPlaceholder: "Forearm, ribs, ankle...",
@@ -96,9 +96,9 @@ const translations = {
     copied: "Copied",
     openInstagram: "Open Instagram DM",
     contactEyebrow: "Contact",
-    contactTitle: "Ready when the real work is.",
+    contactTitle: "DM Yagiz for the next piece.",
     dmInstagram: "DM on Instagram",
-    dmIntro: "Hi GOAT Art Society, I would like to ask about a tattoo appointment.",
+    dmIntro: "Hi Yagiz, I would like to ask about a tattoo appointment.",
     dmName: "Name",
     dmPlacement: "Placement",
     dmSize: "Approx. size",
@@ -110,22 +110,22 @@ const translations = {
     navApproach: "Surec",
     navBooking: "Randevu",
     navContact: "Iletisim",
-    heroTitle: "GOAT Art Society",
-    heroLead: "Guclu isler, sakin isik ve direkt randevu akisi etrafinda kurulan temiz bir dovme stüdyosu deneyimi.",
+    heroTitle: "Yagiz Yeni Tattoo",
+    heroLead: "Istanbul - Bakirkoy merkezli Yagiz Yeni'den black and grey dovme isleri.",
     startBooking: "Randevu baslat",
     viewInstagram: "Instagram'i gor",
-    workEyebrow: "Stüdyo isleri",
+    workEyebrow: "Sanatci isleri",
     workTitle: "Secili dovmeler",
     workText:
-      "Stüdyodan secili dovme isleri icin donen bir onizleme. GOAT arsivi buyudukce bu kareleri final islerle degistiririz.",
+      "Yagiz Yeni'nin secili black and grey dovme isleri icin donen bir onizleme.",
     allWorks: "Tum isleri gor",
     worksPageEyebrow: "Portfolyo",
-    worksPageTitle: "Stüdyo isleri",
-    worksPageText: "GOAT Art Society dovme isleri icin ayrilmis galeri sayfasi. Tam stüdyo arsivi eklenene kadar burada placeholder gorseller var.",
-    cardOne: "Cover-up akis",
-    cardTwo: "Kirmizi kontrast",
-    cardThree: "Floral blackwork",
-    cardFour: "Ozel yerlestirme",
+    worksPageTitle: "Yagiz'in isleri",
+    worksPageText: "Yagiz Yeni'nin black and grey dovme isleri icin ayrilmis galeri sayfasi.",
+    cardOne: "Blackwork akis",
+    cardTwo: "Ince kontrast",
+    cardThree: "Gri detay",
+    cardFour: "Ozel parca",
     noteReference: "referans",
     notePlacement: "bolge",
     noteSize: "boyut",
@@ -141,7 +141,7 @@ const translations = {
     bookingEyebrow: "Randevu yardimcisi",
     bookingTitle: "Randevu talebi gonder.",
     bookingText:
-      "Ismini, fikrini ve tercih ettigin sanatciyi ekle. Secilen bolge ve tasarim onizlemesi talebe bagli kalir.",
+      "Yagiz Yeni icin ismini ve fikrini ekle. Secilen bolge ve tasarim onizlemesi talebe bagli kalir.",
     nameLabel: "Musteri ismi",
     placementLabel: "Bolge",
     placementPlaceholder: "On kol, kaburga, bilek...",
@@ -156,9 +156,9 @@ const translations = {
     copied: "Kopyalandi",
     openInstagram: "Instagram DM ac",
     contactEyebrow: "Iletisim",
-    contactTitle: "Gercek isler gelince hazir.",
+    contactTitle: "Siradaki parca icin Yagiz'a DM at.",
     dmInstagram: "Instagram'dan DM",
-    dmIntro: "Merhaba GOAT Art Society, dovme randevusu hakkinda bilgi almak istiyorum.",
+    dmIntro: "Merhaba Yagiz, dovme randevusu hakkinda bilgi almak istiyorum.",
     dmName: "Isim",
     dmPlacement: "Bolge",
     dmSize: "Yaklasik boyut",
@@ -456,7 +456,7 @@ function setupBookingFlow() {
 
   artistOptionButtons.forEach((button) => {
     button.addEventListener("click", () => {
-      bookingState.selectedArtist = button.dataset.artistOption || "Artist #1";
+      bookingState.selectedArtist = button.dataset.artistOption || "Yagiz Yeni";
       artistOptionButtons.forEach((item) => {
         item.classList.toggle("is-active", item.dataset.artistOption === bookingState.selectedArtist);
       });
@@ -579,7 +579,7 @@ if (workSlides.length > 1) {
 bookingForm?.addEventListener("submit", (event) => {
   event.preventDefault();
   const data = new FormData(bookingForm);
-  bookingState.selectedArtist = String(data.get("artist") || bookingArtistSelect?.value || "Artist #1");
+  bookingState.selectedArtist = String(data.get("artist") || bookingArtistSelect?.value || "Yagiz Yeni");
   bookingForm.dataset.lastBooking = JSON.stringify({
     name: data.get("name") || "",
     idea: data.get("idea") || "",

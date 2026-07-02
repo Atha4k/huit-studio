@@ -7,9 +7,9 @@
   --bone: #fffaf2;
   --muted: #746b60;
   --line: rgba(17, 17, 17, 0.16);
-  --red: #d01924;
-  --red-deep: #7f1017;
-  --oxblood: #9f1e25;
+  --red: #ffffff;
+  --red-deep: #cfcfcf;
+  --oxblood: #111111;
   --moss: #58604a;
   --steel: #6c7378;
   --max: 1160px;
@@ -71,13 +71,13 @@ textarea {
   padding: 12px 16px 12px 22px;
   color: var(--bone);
   background:
-    linear-gradient(90deg, rgba(208, 25, 36, 0.08), transparent 28%),
+    linear-gradient(90deg, rgba(255, 255, 255, 0.08), transparent 28%),
     rgba(8, 8, 8, 0.76);
   border: 1px solid rgba(255, 250, 242, 0.16);
   border-radius: 18px;
   box-shadow:
     0 24px 90px rgba(0, 0, 0, 0.35),
-    0 0 44px rgba(208, 25, 36, 0.08);
+    0 0 44px rgba(255, 255, 255, 0.12);
   backdrop-filter: blur(18px);
   transform: translateX(50%);
 }
@@ -249,7 +249,7 @@ textarea {
 .hero__shade {
   background:
     radial-gradient(circle at 50% 34%, rgba(255, 250, 242, 0.22), transparent 30%),
-    radial-gradient(circle at 36% 36%, rgba(208, 25, 36, 0.18), transparent 32%),
+    radial-gradient(circle at 36% 36%, rgba(255, 255, 255, 0.2), transparent 32%),
     linear-gradient(90deg, rgba(255, 250, 242, 0.12), rgba(0, 0, 0, 0.12) 50%, rgba(0, 0, 0, 0.32)),
     linear-gradient(0deg, rgba(0, 0, 0, 0.76) 0%, rgba(0, 0, 0, 0.18) 46%, rgba(0, 0, 0, 0.42) 100%);
 }
@@ -260,7 +260,7 @@ textarea {
   width: 54vw;
   max-width: 760px;
   background:
-    radial-gradient(circle, rgba(208, 25, 36, 0.56), rgba(208, 25, 36, 0.22) 28%, transparent 64%);
+    radial-gradient(circle, rgba(255, 255, 255, 0.66), rgba(255, 255, 255, 0.24) 28%, transparent 64%);
   filter: blur(26px);
   opacity: 0;
   mix-blend-mode: screen;
@@ -290,7 +290,7 @@ textarea {
   place-items: center;
   width: clamp(320px, 32vw, 520px);
   aspect-ratio: 2.45 / 1;
-  margin-bottom: clamp(250px, 34vh, 320px);
+  margin-bottom: clamp(18px, 4vh, 42px);
   color: var(--bone);
   pointer-events: none;
   user-select: none;
@@ -302,7 +302,7 @@ textarea {
   inset: 13%;
   border-radius: 50%;
   background:
-    radial-gradient(circle, rgba(255, 39, 48, 0.42), rgba(208, 25, 36, 0.22) 34%, transparent 70%);
+    radial-gradient(circle, rgba(255, 255, 255, 0.58), rgba(255, 255, 255, 0.22) 34%, transparent 70%);
   filter: blur(18px);
   opacity: 0.88;
 }
@@ -317,7 +317,42 @@ textarea {
   mix-blend-mode: screen;
   filter:
     drop-shadow(0 0 22px rgba(255, 255, 255, 0.16))
-    drop-shadow(0 0 34px rgba(208, 25, 36, 0.28));
+    drop-shadow(0 0 34px rgba(255, 255, 255, 0.18));
+}
+
+.artist-logo-image {
+  display: block;
+  object-fit: contain;
+}
+
+.logo-slot .artist-logo-image {
+  display: block;
+}
+
+.artist-profile-image {
+  display: block;
+  object-fit: cover;
+}
+
+.artist-profile-image--header {
+  width: 48px;
+  height: 48px;
+  border: 1px solid rgba(255, 255, 255, 0.34);
+  border-radius: 50%;
+  box-shadow:
+    0 0 18px rgba(255, 255, 255, 0.18),
+    0 10px 30px rgba(0, 0, 0, 0.28);
+}
+
+.artist-logo-image--hero {
+  position: relative;
+  z-index: 2;
+  width: min(280px, 72vw);
+  height: min(350px, 52vh);
+  opacity: 0.96;
+  filter:
+    drop-shadow(0 0 24px rgba(255, 255, 255, 0.28))
+    drop-shadow(0 0 56px rgba(255, 255, 255, 0.18));
 }
 
 .goat-logo {
@@ -411,7 +446,7 @@ textarea {
   height: 230px;
   pointer-events: none;
   background:
-    radial-gradient(ellipse at center, rgba(255, 242, 219, 0.44), rgba(208, 25, 36, 0.12) 38%, transparent 72%);
+    radial-gradient(ellipse at center, rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0.16) 38%, transparent 72%);
   filter: blur(18px);
   transform: translateX(-50%);
 }
@@ -458,9 +493,9 @@ textarea {
 
 .machine-viewer.is-error {
   min-height: 180px;
-  border: 1px solid rgba(255, 69, 79, 0.22);
+  border: 1px solid rgba(255, 255, 255, 0.22);
   border-radius: 16px;
-  background: rgba(208, 25, 36, 0.08);
+  background: rgba(255, 255, 255, 0.08);
 }
 
 .machine-viewer.is-error::before {
@@ -487,7 +522,7 @@ textarea {
 
 .hero .eyebrow,
 .contact .eyebrow {
-  color: #ff454f;
+  color: rgba(255, 255, 255, 0.78);
 }
 
 h1,
@@ -564,10 +599,10 @@ h3 {
 }
 
 .button--light {
-  color: var(--bone);
-  border-color: rgba(255, 69, 79, 0.86);
-  background: linear-gradient(135deg, var(--red), var(--red-deep));
-  box-shadow: 0 0 28px rgba(208, 25, 36, 0.26);
+  color: var(--ink);
+  border-color: rgba(255, 255, 255, 0.9);
+  background: linear-gradient(135deg, #ffffff, #d9d9d9);
+  box-shadow: 0 0 30px rgba(255, 255, 255, 0.22);
 }
 
 .button--ghost {
@@ -645,7 +680,7 @@ h3 {
   width: 2px;
   height: 78%;
   border: 0;
-  background: var(--red);
+  background: var(--ink);
   transform: rotate(11deg);
 }
 
@@ -705,7 +740,7 @@ h3 {
 .works-preview__backdrop::after {
   content: "";
   background:
-    radial-gradient(circle at 72% 38%, rgba(208, 25, 36, 0.22), transparent 22%),
+    radial-gradient(circle at 72% 38%, rgba(255, 255, 255, 0.18), transparent 22%),
     linear-gradient(90deg, rgba(0, 0, 0, 0.92), rgba(0, 0, 0, 0.62)),
     linear-gradient(0deg, rgba(0, 0, 0, 0.96), transparent 46%, rgba(0, 0, 0, 0.9));
 }
@@ -726,21 +761,21 @@ h3 {
 .work-bg--one {
   top: 16%;
   right: 8%;
-  background-image: url("assets/yigit/works/work-01.jpg");
+  background-image: url("assets/yigit/works/work-02.jpg");
   transform: rotate(6deg);
 }
 
 .work-bg--two {
   bottom: 8%;
   right: 30%;
-  background-image: url("assets/yigit/works/work-05.jpg");
+  background-image: url("assets/yigit/works/work-06.jpg");
   transform: rotate(-9deg) scale(0.86);
 }
 
 .work-bg--three {
   top: 6%;
   left: 6%;
-  background-image: url("assets/yigit/works/work-12.jpg");
+  background-image: url("assets/yigit/works/work-10.jpg");
   transform: rotate(-4deg) scale(0.78);
 }
 
@@ -786,7 +821,7 @@ h3 {
   pointer-events: none;
   background:
     linear-gradient(0deg, rgba(0, 0, 0, 0.78), transparent 42%),
-    radial-gradient(circle at 74% 20%, rgba(208, 25, 36, 0.2), transparent 30%);
+    radial-gradient(circle at 74% 20%, rgba(255, 255, 255, 0.18), transparent 30%);
 }
 
 .work-slide {
@@ -835,6 +870,16 @@ h3 {
   padding: 150px 0 58px;
   color: var(--bone);
   text-align: center;
+}
+
+.works-hero .logo-slot {
+  width: clamp(210px, 24vw, 320px);
+  margin-bottom: 24px;
+}
+
+.works-hero .artist-logo-image--hero {
+  width: min(180px, 54vw);
+  height: auto;
 }
 
 .works-hero p:not(.eyebrow) {
@@ -1058,8 +1103,8 @@ h3 {
 }
 
 .idea-paper.is-dragging {
-  border-color: rgba(208, 25, 36, 0.62);
-  box-shadow: 14px 16px 0 rgba(17, 17, 17, 0.08), 0 0 0 2px rgba(208, 25, 36, 0.16);
+  border-color: rgba(17, 17, 17, 0.62);
+  box-shadow: 14px 16px 0 rgba(17, 17, 17, 0.08), 0 0 0 2px rgba(17, 17, 17, 0.16);
 }
 
 .idea-paper canvas,
@@ -1106,7 +1151,7 @@ h3 {
 
 .idea-upload {
   cursor: pointer;
-  color: var(--bone);
+  color: var(--ink);
 }
 
 .idea-upload input {
@@ -1138,10 +1183,10 @@ h3 {
 }
 
 .body-selector button.is-active {
-  color: var(--bone);
+  color: var(--ink);
   border-color: var(--red);
   background: linear-gradient(135deg, var(--red), var(--red-deep));
-  box-shadow: 0 0 24px rgba(208, 25, 36, 0.18);
+  box-shadow: 0 0 24px rgba(255, 255, 255, 0.22);
 }
 
 .placement-preview {
@@ -1318,7 +1363,7 @@ h3 {
   grid-column: 1 / -1;
   min-height: 24px;
   margin: 0;
-  color: var(--red);
+  color: var(--ink);
   font-weight: 900;
   text-transform: uppercase;
 }
@@ -1330,7 +1375,7 @@ h3 {
 
 .artist-mini-grid {
   display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
   gap: 10px;
   margin-top: 18px;
 }
@@ -1342,7 +1387,7 @@ h3 {
   border: 1px solid rgba(17, 17, 17, 0.16);
   border-radius: 8px;
   background:
-    linear-gradient(135deg, rgba(208, 25, 36, 0.08), transparent 44%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.34), transparent 44%),
     rgba(255, 250, 242, 0.78);
   cursor: pointer;
   font-size: 0.82rem;
@@ -1353,10 +1398,10 @@ h3 {
 
 .artist-mini-card:hover,
 .artist-mini-card.is-active {
-  color: var(--bone);
-  border-color: rgba(208, 25, 36, 0.8);
+  color: var(--ink);
+  border-color: rgba(255, 255, 255, 0.9);
   background: linear-gradient(135deg, var(--red), var(--red-deep));
-  box-shadow: 0 18px 46px rgba(208, 25, 36, 0.2);
+  box-shadow: 0 18px 46px rgba(255, 255, 255, 0.18);
   transform: translateY(-2px);
 }
 
@@ -1484,7 +1529,7 @@ h3 {
 
   .hero__shade {
     background:
-      radial-gradient(circle at 52% 42%, rgba(208, 25, 36, 0.2), transparent 28%),
+      radial-gradient(circle at 52% 42%, rgba(255, 255, 255, 0.2), transparent 28%),
       linear-gradient(90deg, rgba(0, 0, 0, 0.88), rgba(0, 0, 0, 0.52)),
       linear-gradient(0deg, rgba(0, 0, 0, 0.94), transparent 56%, rgba(0, 0, 0, 0.84));
   }
@@ -1596,7 +1641,7 @@ h3 {
 
   .logo-slot {
     width: min(330px, 86vw);
-    margin-bottom: 265px;
+    margin-bottom: 96px;
   }
 
   .machine-viewer {
